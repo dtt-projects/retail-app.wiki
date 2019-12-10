@@ -1,0 +1,1 @@
+This file is meant to read the hidden creds file which keeps confidential information off of Github. [Here](https://github.com/dtt-projects/retail-app/blob/master/scripts/read-hidden.js)is a link to the file.
