@@ -1,0 +1,1 @@
+This file was built to help with handle session's in the system. A session is linked by a uuid for both the server and client. [Here](https://github.com/dtt-projects/retail-app/blob/Development/scripts/session-helper.js) is a link to the file that is on Github.
