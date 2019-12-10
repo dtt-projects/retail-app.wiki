@@ -1,4 +1,4 @@
-The client.js file is used to test the IBM system.  We were given this page to see what it is like to interact with their system. Click [here](https://github.com/dtt-projects/retail-app/blob/Development/public/javascripts/client.js) to view the file 
+The client.js file is used to test the IBM system.  We were given this page to see what it is like to interact with their system. Click [here](https://github.com/dtt-projects/retail-app/blob/Development/public/javascripts/client.js) to view the file.
 /**
  * @module public/javascripts/client.js
  * @fileoverview Front-end code in case interactivity or any JavaScript-related
