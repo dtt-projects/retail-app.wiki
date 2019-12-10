@@ -1,0 +1,1 @@
+This is the [README](https://github.com/dtt-projects/retail-app/blob/master/README.md) that links to the setup and core api's that are used.
